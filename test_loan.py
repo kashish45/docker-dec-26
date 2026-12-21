@@ -8,7 +8,7 @@ def client():
 def test_home(client):
     response = client.get("/")
     assert response.status_code == 200 #404 405
-    assert b"<h1>Welcome to the Loan API ACCOUNT!!!!</h1>" in response.data
+    assert b"<h1>Hey Kashish, Welcome to the Loan API ACCOUNT!!!!</h1>" in response.data
 
 
 def test_predict_million(client):

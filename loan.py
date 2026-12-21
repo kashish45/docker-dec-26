@@ -7,7 +7,7 @@ with open('classifier.pkl', 'rb') as f:
 
 @app.route("/",methods=["GET"])  # decorator
 def home():
-    return "<h1>Welcome to the Loan API ACCOUNT!!!!</h1>"
+    return "<h1>Hey Kashish, Welcome to the Loan API ACCOUNT!!!!</h1>"
 
 @app.route("/predict", methods=["GET"])
 def predict():
