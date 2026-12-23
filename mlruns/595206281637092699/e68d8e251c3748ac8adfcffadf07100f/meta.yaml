@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/thekashishbhagat/Downloads/docker-dec-26/docker-dec-26/mlruns/595206281637092699/e68d8e251c3748ac8adfcffadf07100f/artifacts
+end_time: 1797994200090
+entry_point_name: ''
+experiment_id: '595206281637092699'
+lifecycle_stage: active
+run_id: e68d8e251c3748ac8adfcffadf07100f
+run_name: run_4
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797994198252
+status: 3
+tags: []
+user_id: thekashishbhagat

@@ -1,0 +1,10 @@
+artifact_location: file:///Users/thekashishbhagat/Downloads/docker-dec-26/docker-dec-26/mlruns/595206281637092699/models/m-2b7823d2994c4114be04b919386865d7/artifacts
+creation_timestamp: 1797994200126
+experiment_id: '595206281637092699'
+last_updated_timestamp: 1797994201895
+model_id: m-2b7823d2994c4114be04b919386865d7
+model_type: null
+name: rf_model
+source_run_id: 60c21d23e3004d0d8f25f4b5a019a264
+status: 2
+status_message: null

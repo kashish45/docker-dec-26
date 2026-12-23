@@ -1,0 +1,10 @@
+artifact_location: file:///Users/thekashishbhagat/Downloads/docker-dec-26/docker-dec-26/mlruns/595206281637092699/models/m-d1c093b10f174a29bc675867e5312874/artifacts
+creation_timestamp: 1797994832222
+experiment_id: '595206281637092699'
+last_updated_timestamp: 1797994834270
+model_id: m-d1c093b10f174a29bc675867e5312874
+model_type: null
+name: my_model
+source_run_id: 3b31364383bc4bbb93cd944f73194f76
+status: 2
+status_message: null
